@@ -1,0 +1,6 @@
+{
+  "name": "Ridge Runner",
+  "description": "Physics-based 2D hill climb racing game with off-road vehicles, uphill tracks, coins and diamonds, custom upgrades, and an interactive garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
