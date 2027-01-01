@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.ridge_runner_theta.twa",
+        "sha256_cert_fingerprints": ["1C:DE:E8:BF:14:71:C3:63:50:EB:B4:10:A2:65:5A:4A:3F:F8:A0:AA:98:26:A1:46:26:DC:45:19:33:62:93:DD"]
+      }
+    }]
